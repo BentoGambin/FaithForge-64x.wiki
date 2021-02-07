@@ -10,6 +10,10 @@ Now open the zip folder, inside there will be asingle folder, named Faithforge. 
 
 Now you can delete the _**FaithForge-64x-master.zip**_
 
-Open the game and select it in the resource pack menu.
+This pack was made to be used on top of regular faithful, so now go download it at https://faithful.team/faithful-1-16-4/ and put the zip in the **resourcepacks** folder aswell.
+
+Open the game and set load order to be:
+   first: Faithforge64x
+   last: Faithful-1-16-4
 
 Natural textures should be on, connected textures should be fancy and leves should be set to smart.
