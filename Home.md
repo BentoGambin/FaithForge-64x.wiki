@@ -1,4 +1,4 @@
-Some are from the discord channel, If you want you screenshot to be featured head on over there!
+Some are from the discord channel, If you want you screenshot to be featured head on [over there](https://discord.gg/2J9f8yyJW5)!
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-17_16.26.03.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-18_00.29.27.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-18_00.43.03.png?raw=true)
