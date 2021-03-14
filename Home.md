@@ -8,12 +8,12 @@ Custom bookshelf models:
 Natural looking flora:
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-20_15.40.45.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-22_19.22.12.png?raw=true)
-![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-23_00.55.48.png?raw=true)
 3D rails:
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-26_18.25.35.png?raw=true)
 Custom enchanting table:
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-26_20.14.58.png?raw=true)
 Mekanism support:
+![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-23_00.55.48.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-26_20.17.53.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-26_20.18.49.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-29_03.14.49.png?raw=true)
