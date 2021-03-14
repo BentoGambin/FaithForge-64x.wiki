@@ -16,6 +16,7 @@ Mekanism support:
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-23_00.55.48.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-26_20.17.53.png?raw=true)
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-26_20.18.49.png?raw=true)
+Subterranean wilderness support:
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-29_03.14.49.png?raw=true)
 RS support:
 ![](https://github.com/BentoGambin/FaithForge-64x/blob/wiki_images/wiki_images/2021-01-29_03.41.36.png?raw=true)
